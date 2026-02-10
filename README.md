@@ -12,13 +12,7 @@ This project contains:
 - **Base URL**: `http://localhost:4000`
 - **API base path**: `/api/v1`
 
-#### 1.1. Setup
 
-1. Create `.env` from the example:
-
-```bash
-cp .env.example .env
-```
 
 2. Adjust values if needed:
 
@@ -159,8 +153,7 @@ Auth state is managed via a simple React context (`AuthProvider`) and stored in 
 1. **Backend**:
 
 ```bash
-cd d:/primetrade
-cp .env.example .env   # then edit values
+
 npm install
 npm run dev
 ```
