@@ -14,11 +14,7 @@ This project contains:
 
 #### 1.1. Setup
 
-1. Create `.env` from the example:
-
-```bash
-cp .env.example .env
-```
+1. Create `.env`
 
 2. Adjust values if needed:
 
