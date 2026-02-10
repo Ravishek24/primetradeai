@@ -159,8 +159,7 @@ Auth state is managed via a simple React context (`AuthProvider`) and stored in 
 1. **Backend**:
 
 ```bash
-cd d:/primetrade
-cp .env.example .env   # then edit values
+
 npm install
 npm run dev
 ```
